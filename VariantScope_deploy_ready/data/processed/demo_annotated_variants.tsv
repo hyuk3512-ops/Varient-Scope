@@ -1,0 +1,16 @@
+chrom	pos	ref	alt	gene	consequence	impact	clinvar_significance	gnomad_af	existing_variation	disease_context
+chr17	43071077	C	T	BRCA1	stop_gained	HIGH	Pathogenic	0.00001	rs80357713	Hereditary breast/ovarian cancer
+chr13	32316461	G	A	BRCA2	splice_donor_variant	HIGH	Likely_pathogenic	0.00004	rs80359550	Hereditary breast/ovarian cancer
+chr16	23603198	A	G	PALB2	frameshift_variant	HIGH	Pathogenic	0.00002	rs180177102	Hereditary breast/ovarian cancer
+chr17	7675088	C	T	TP53	missense_variant	MODERATE	Pathogenic	0.00010	rs121912651	Li-Fraumeni syndrome
+chr11	108236168	G	A	ATM	stop_gained	HIGH	Likely_pathogenic	0.00080	rs587781456	Hereditary cancer predisposition
+chr22	28695868	T	C	CHEK2	missense_variant	MODERATE	Conflicting_interpretations	0.00400	rs17879961	Hereditary cancer predisposition
+chr10	87961003	C	A	PTEN	missense_variant	MODERATE	Pathogenic	0.00003	rs121909229	PTEN hamartoma tumor syndrome
+chr19	1220836	G	A	STK11	splice_acceptor_variant	HIGH	Pathogenic	0.00000	rs587780183	Peutz-Jeghers syndrome
+chr16	68835645	A	G	CDH1	missense_variant	MODERATE	Likely_pathogenic	0.00050	rs587780570	Hereditary diffuse gastric cancer
+chr17	41276045	G	A	BRCA1	synonymous_variant	LOW	Benign	0.12000	rs799917	Hereditary breast/ovarian cancer
+chr2	47641559	C	T	MSH2	missense_variant	MODERATE	Pathogenic	0.00020	rs63750043	Lynch syndrome
+chr3	37081657	G	T	MLH1	stop_gained	HIGH	Pathogenic	0.00007	rs63750919	Lynch syndrome
+chr7	55249071	G	A	EGFR	missense_variant	MODERATE	Pathogenic	0.02000	rs121434568	Somatic cancer hotspot
+chr12	25398284	C	A	KRAS	missense_variant	MODERATE	Pathogenic	0.01500	rs121913529	Somatic cancer hotspot
+

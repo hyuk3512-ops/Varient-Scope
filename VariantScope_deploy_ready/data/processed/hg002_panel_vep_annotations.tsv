@@ -1,0 +1,51 @@
+chrom	pos	ref	alt	gene	consequence	impact	clinvar_significance	gnomad_af	existing_variation	disease_context
+chr10	87863959	G	A	PTEN	5_prime_UTR_variant	MODIFIER	benign;likely_benign		rs12573787	Hereditary breast/ovarian cancer panel subset
+chr10	87864103	CT	C	PTEN	5_prime_UTR_variant	MODIFIER	benign		COSV64292182;rs71022512	Hereditary breast/ovarian cancer panel subset
+chr10	87864144	G	C	PTEN	5_prime_UTR_variant	MODIFIER	benign		COSV100909884;rs2943772	Hereditary breast/ovarian cancer panel subset
+chr10	87864665	G	A	PTEN	intron_variant	MODIFIER			rs34220389	Hereditary breast/ovarian cancer panel subset
+chr10	87866329	T	A	PTEN	intron_variant	MODIFIER			rs1903859	Hereditary breast/ovarian cancer panel subset
+chr10	87866618	T	TC	PTEN	intron_variant	MODIFIER			rs79540160	Hereditary breast/ovarian cancer panel subset
+chr10	87869218	A	AT	PTEN	intron_variant	MODIFIER			rs5786796	Hereditary breast/ovarian cancer panel subset
+chr10	87869609	G	C	PTEN	intron_variant	MODIFIER			rs143282226	Hereditary breast/ovarian cancer panel subset
+chr10	87876919	C	CT	PTEN	intron_variant	MODIFIER			rs60047601	Hereditary breast/ovarian cancer panel subset
+chr10	87879299	AG	A	PTEN	intron_variant	MODIFIER			rs11355437	Hereditary breast/ovarian cancer panel subset
+chr10	87880205	G	A	PTEN	intron_variant	MODIFIER			rs2673836	Hereditary breast/ovarian cancer panel subset
+chr10	87881465	G	A	PTEN	intron_variant	MODIFIER			rs11202594	Hereditary breast/ovarian cancer panel subset
+chr10	87888059	G	C	PTEN	intron_variant	MODIFIER			rs538049890	Hereditary breast/ovarian cancer panel subset
+chr10	87893929	A	G	PTEN	intron_variant	MODIFIER	benign		COSV64292778;rs1903858	Hereditary breast/ovarian cancer panel subset
+chr10	87895479	A	G	PTEN	intron_variant	MODIFIER			rs10887763	Hereditary breast/ovarian cancer panel subset
+chr10	87895485	C	CA	PTEN	intron_variant	MODIFIER			rs3831732	Hereditary breast/ovarian cancer panel subset
+chr10	87899396	T	A	PTEN	intron_variant	MODIFIER			rs1234216	Hereditary breast/ovarian cancer panel subset
+chr10	87902747	A	G	PTEN	intron_variant	MODIFIER			rs2735357	Hereditary breast/ovarian cancer panel subset
+chr10	87905755	G	A	PTEN	intron_variant	MODIFIER			rs12569872	Hereditary breast/ovarian cancer panel subset
+chr10	87913812	C	T	PTEN	intron_variant	MODIFIER			rs1234225	Hereditary breast/ovarian cancer panel subset
+chr10	87914400	T	G	PTEN	intron_variant	MODIFIER			rs12569998	Hereditary breast/ovarian cancer panel subset
+chr10	87914725	C	G	PTEN	intron_variant	MODIFIER			rs144422985	Hereditary breast/ovarian cancer panel subset
+chr10	87915539	A	G	PTEN	intron_variant	MODIFIER			rs1234224	Hereditary breast/ovarian cancer panel subset
+chr10	87916553	GTAGGTCATAGTTTGACAACAAGACTTGGAAGA	G	PTEN	intron_variant	MODIFIER			rs11267149	Hereditary breast/ovarian cancer panel subset
+chr10	87924457	C	A	PTEN	intron_variant	MODIFIER			rs1236816	Hereditary breast/ovarian cancer panel subset
+chr10	87925886	T	C	PTEN	intron_variant	MODIFIER			COSV64297678;rs10490920	Hereditary breast/ovarian cancer panel subset
+chr10	87926409	TCA	T	PTEN	intron_variant	MODIFIER			rs3831733	Hereditary breast/ovarian cancer panel subset
+chr10	87929564	G	A	PTEN	intron_variant	MODIFIER			rs1234213	Hereditary breast/ovarian cancer panel subset
+chr10	87931195	T	TTTATC	PTEN	intron_variant	MODIFIER	benign		rs1799734	Hereditary breast/ovarian cancer panel subset
+chr10	87938433	C	A	PTEN	intron_variant	MODIFIER			COSV64291125;rs1234214	Hereditary breast/ovarian cancer panel subset
+chr10	87939294	GTTTT	G	PTEN	intron_variant	MODIFIER			rs71022513	Hereditary breast/ovarian cancer panel subset
+chr10	87939294	GTTTT	GT	PTEN	intron_variant	MODIFIER				Hereditary breast/ovarian cancer panel subset
+chr10	87939452	C	T	PTEN	intron_variant	MODIFIER			COSV64292315;rs2673803	Hereditary breast/ovarian cancer panel subset
+chr10	87939535	A	T	PTEN	intron_variant	MODIFIER			rs200653010	Hereditary breast/ovarian cancer panel subset
+chr10	87939536	CTGGTCTTGAACTCT	C	PTEN	intron_variant	MODIFIER			rs143486581	Hereditary breast/ovarian cancer panel subset
+chr10	87945672	G	C	PTEN	intron_variant	MODIFIER			rs2735343	Hereditary breast/ovarian cancer panel subset
+chr10	87947508	T	C	PTEN	intron_variant	MODIFIER			rs2248293	Hereditary breast/ovarian cancer panel subset
+chr10	87948607	TA	T	PTEN	intron_variant	MODIFIER			rs10711306	Hereditary breast/ovarian cancer panel subset
+chr10	87948937	CA	C	PTEN	intron_variant	MODIFIER			rs11294924	Hereditary breast/ovarian cancer panel subset
+chr10	87952716	G	A	PTEN	intron_variant	MODIFIER			rs2673832	Hereditary breast/ovarian cancer panel subset
+chr10	87956350	T	C	PTEN	intron_variant	MODIFIER			COSV64308268;rs12572106	Hereditary breast/ovarian cancer panel subset
+chr10	87956590	A	T	PTEN	intron_variant	MODIFIER			rs1029321926	Hereditary breast/ovarian cancer panel subset
+chr10	87958144	C	T	PTEN	intron_variant	MODIFIER			rs961598296	Hereditary breast/ovarian cancer panel subset
+chr10	87960876	C	CT	PTEN	splice_polypyrimidine_tract_variant&intron_variant	LOW	benign;likely_benign;uncertain_significance		rs34003473	Hereditary breast/ovarian cancer panel subset
+chr10	87961150	T	G	PTEN	intron_variant	MODIFIER	benign		COSV64292683;rs555895	Hereditary breast/ovarian cancer panel subset
+chr10	87961337	C	T	PTEN	intron_variant	MODIFIER	benign		rs2736627	Hereditary breast/ovarian cancer panel subset
+chr10	87961655	C	T	PTEN	intron_variant	MODIFIER			rs926091	Hereditary breast/ovarian cancer panel subset
+chr10	87962507	T	C	PTEN	intron_variant	MODIFIER			rs806677	Hereditary breast/ovarian cancer panel subset
+chr10	87963585	C	T	PTEN	intron_variant	MODIFIER			rs532678	Hereditary breast/ovarian cancer panel subset
+chr10	87964535	AAC	A	PTEN	intron_variant	MODIFIER			rs111350584	Hereditary breast/ovarian cancer panel subset
